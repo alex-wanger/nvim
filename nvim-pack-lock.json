@@ -1,0 +1,13 @@
+{
+  "plugins": {
+    "blink.cmp": {
+      "rev": "539053d87740e357a96fb304c9a4da2ef27b3576",
+      "src": "https://github.com/saghen/blink.cmp",
+      "version": "'v1.10.0'"
+    },
+    "rose-pine": {
+      "rev": "ff483051a47e27d84bdef47703538df1ed9f4a47",
+      "src": "https://github.com/rose-pine/neovim"
+    }
+  }
+}
