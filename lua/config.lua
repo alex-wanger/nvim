@@ -1,7 +1,6 @@
 
 -- Line numbers
 vim.o.number = true
-vim.o.relativenumber = true   -- shows relative distance to other lines; great with counts like 5j
 
 -- Indentation
 vim.o.tabstop = 4
@@ -22,8 +21,6 @@ vim.o.wrap = false            -- don't soft-wrap long lines
 
 -- Behavior
 vim.o.mouse = 'a'             -- enable mouse everywhere
-vim.g.clipboard = 'osc52' -- yank/paste shares your OS clipboard
-vim.o.clipboard = 'unnamedplus' -- yank/paste shares your OS clipboard
 vim.o.undofile = true         -- persistent undo across sessions
 vim.o.updatetime = 250        -- faster CursorHold events, swap-file writes
 vim.o.splitright = true       -- vertical splits open to the right

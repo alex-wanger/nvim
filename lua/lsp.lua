@@ -1,6 +1,5 @@
 require('blink.cmp').setup({
-  fuzzy = { implementation = 'lua' },  -- avoids needing a prebuilt binary / build step
-  keymap = { preset = 'default' },     -- <C-y> accept, <C-n>/<C-p> or Up/Down to navigate
+  keymap = { preset = 'super-tab' },     -- <C-y> accept, <C-n>/<C-p> or Up/Down to navigate
   sources = { default = { 'lsp', 'path', 'buffer' } },
 })
 
