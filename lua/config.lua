@@ -1,5 +1,3 @@
-
--- Line numbers
 vim.o.number = true
 
 -- Indentation
